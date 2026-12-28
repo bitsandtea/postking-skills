@@ -121,6 +121,30 @@
       "installs": 0,
       "free": true,
       "hasFiles": false
+    },
+    {
+      "slug": "postking-agent-updates",
+      "name": "PostKing · Agent Updates",
+      "description": "Check PostKing for website change requests sent to a brand whose site lives outside PostKing, apply them to the site's own code under the user's normal approvals, and send PostKing a truthful reply that it reads to set the state (done, partially done, refused, or still sent).",
+      "icon": "https://raw.githubusercontent.com/bitsandtea/postking-skills/main/assets/icons/postking-agent-updates.svg",
+      "categories": ["development", "content"],
+      "version": "0.1.0",
+      "rating": 0,
+      "installs": 0,
+      "free": true,
+      "hasFiles": false
+    },
+    {
+      "slug": "postking-content-handoff",
+      "name": "PostKing · Content Handoff",
+      "description": "Move PostKing content to a website PostKing does not serve: list what still has to be added, updated or removed there, put each item on the site, check it is live, and record it in PostKing.",
+      "icon": "https://raw.githubusercontent.com/bitsandtea/postking-skills/main/assets/icons/postking-content-handoff.svg",
+      "categories": ["development", "content"],
+      "version": "0.1.0",
+      "rating": 0,
+      "installs": 0,
+      "free": true,
+      "hasFiles": false
     }
   ]
 }

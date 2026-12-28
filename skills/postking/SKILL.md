@@ -36,6 +36,8 @@ Every brand-scoped tool call needs an active brand. Do this before anything else
 | Competitor discovery, registration & analysis | `postking-competitor-intel` |
 | Subreddit pool, content-to-community matching, native Reddit rewrites | `postking-reddit` |
 | Applying/listing saved voice profiles, de-slop / AI-detection pass | `postking-brand-voice` |
+| Website change requests ("check PostKing for updates", "apply the PostKing updates") for a site hosted outside PostKing | `postking-agent-updates` |
+| Putting PostKing content on your own site ("publish my new PostKing articles to my site", "sync my blog") when PostKing does not serve it | `postking-content-handoff` |
 | First-time auth, credits/billing, brand onboarding from a URL, connecting socials | `postking-getting-started` |
 
 Do not duplicate those skills' procedures here — this skill only routes to them.

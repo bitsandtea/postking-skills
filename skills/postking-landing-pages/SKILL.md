@@ -35,6 +35,7 @@ Use this skill when the user wants to generate a new landing page, edit or AI-re
 - `get_landing_page_translations`, `create_landing_page_translation`, `get_side_page_translations`, `create_side_page_translation` — landing-page language variants — see "Landing page translations".
 - `list_asset_slots`, `assign_asset_to_slot` — discover a page's asset slots and assign/reassign/clear the asset in a slot (works for main LPs and side pages — see "Assign or reassign an asset to a slot").
 - `add_domain`, `verify_domain`, `list_domains`, `delete_domain`, `connect_landing_page_domain`, `switch_domain_hosting_mode`, `set_domain_revalidate_secret` — custom domains and self-hosting — see "Custom domain".
+- `get_related_pages_settings`, `set_related_pages_settings` — which pages may appear in the related-page cards at the bottom of side pages (not footer or in-text links). New pages are eligible by default; e.g. `exclude: { folders: ['subreddits'] }`.
 - `publish_landing_page`, `delete_landing_page` — publish/lifecycle.
 
 ## Procedure

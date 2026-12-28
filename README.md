@@ -65,7 +65,7 @@ Agents that support skill discovery via the [agentskills.io](https://agentskills
 
 ## What's in this repo
 
-Ten skills, MCP-first. The recommended entry point is **`postking`**; the other nine are specialist skills it routes to for first-run setup, social, blog, landing pages, SEO / GEO, campaigns, competitor intelligence, Reddit growth, and brand voice / quality.
+Eleven skills, MCP-first. The recommended entry point is **`postking`**; the other ten are specialist skills it routes to for first-run setup, social, blog, landing pages, SEO / GEO, campaigns, competitor intelligence, Reddit growth, brand voice / quality, and website change requests for sites hosted outside PostKing.
 
 | Skill | What it does | Backend |
 |---|---|---|
@@ -79,8 +79,10 @@ Ten skills, MCP-first. The recommended entry point is **`postking`**; the other 
 | [`postking-competitor-intel`](skills/postking-competitor-intel/) | Discover, register, and analyze a brand's competitors (probe → classify → add → analyze → compare). | MCP |
 | [`postking-reddit`](skills/postking-reddit/) | Build a fit-scored subreddit pool, match content to communities with posting angles, and natively rewrite posts for Reddit. | MCP |
 | [`postking-brand-voice`](skills/postking-brand-voice/) | List and apply saved voice profiles, and run the de-slop / AI-detection pass on content. | MCP (+ optional CLI) |
+| [`postking-agent-updates`](skills/postking-agent-updates/) | Pick up website change requests the PostKing team sent for a site hosted outside PostKing, apply them to the site's code, and reply so PostKing can set the state. | Hosted MCP |
+| [`postking-content-handoff`](skills/postking-content-handoff/) | Put new, changed and removed PostKing content on a site PostKing does not serve, check it is live, and record it. | Hosted MCP |
 
-`postking` drives both the `pking` CLI and MCP tool calls directly. The other nine are MCP-driven, with an optional `pking` CLI fast path where one exists — connect `postking-mcp` (local stdio or hosted at `mcp.postking.app`) to use them.
+`postking` drives both the `pking` CLI and MCP tool calls directly. The other eleven are MCP-driven, with an optional `pking` CLI fast path where one exists — connect `postking-mcp` (local stdio or hosted at `mcp.postking.app`) to use them.
 
 ---
 
@@ -102,7 +104,7 @@ Then in your agent:
 
 ### Option 2 — specialist skills (MCP)
 
-The nine specialist skills (`postking-getting-started`, `postking-social`, `postking-blog`, `postking-landing-pages`, `postking-seo`, `postking-campaign-launch`, `postking-competitor-intel`, `postking-reddit`, `postking-brand-voice`) talk to PostKing through the [`postking-mcp`](https://www.npmjs.com/package/postking-mcp) server.
+The eleven specialist skills (`postking-getting-started`, `postking-social`, `postking-blog`, `postking-landing-pages`, `postking-seo`, `postking-campaign-launch`, `postking-competitor-intel`, `postking-reddit`, `postking-brand-voice`, `postking-agent-updates`, `postking-content-handoff`) talk to PostKing through the [`postking-mcp`](https://www.npmjs.com/package/postking-mcp) server.
 
 **Local stdio:**
 
@@ -135,7 +137,9 @@ postking-skills/
 │   ├── postking-campaign-launch/    # Storylines-driven campaign launch
 │   ├── postking-competitor-intel/   # Competitor discovery, registration & analysis
 │   ├── postking-reddit/             # Subreddit pool, content matching, native rewrites
-│   └── postking-brand-voice/        # Voice profile listing/application, de-slop / AI-detection
+│   ├── postking-brand-voice/        # Voice profile listing/application, de-slop / AI-detection
+│   ├── postking-agent-updates/      # Website change requests for external sites: apply, reply, state
+│   └── postking-content-handoff/    # Content for external sites: queue, publish, check live, record
 ├── assets/icons/                    # Per-skill catalog icons (SVG)
 ├── catalog.json                     # Machine-readable index for marketplaces
 └── README.md

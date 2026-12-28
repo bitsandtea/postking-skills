@@ -59,6 +59,16 @@
       "name": "postking-brand-voice",
       "source": "./skills/postking-brand-voice",
       "description": "List and apply saved PostKing voice profiles when generating or rewriting content, then run a de-slop pass that replaces stock LLM phrasing, filler, and canned transitions with plainer, more specific prose."
+    },
+    {
+      "name": "postking-agent-updates",
+      "source": "./skills/postking-agent-updates",
+      "description": "Check PostKing for website change requests sent to a brand whose site lives outside PostKing, apply them to the site's own code under the user's normal approvals, and send PostKing a truthful reply that it reads to set the state (done, partially done, refused, or still sent)."
+    },
+    {
+      "name": "postking-content-handoff",
+      "source": "./skills/postking-content-handoff",
+      "description": "Move PostKing content to a website PostKing does not serve: list what still has to be added, updated or removed there, put each item on the site, check it is live, and record it in PostKing."
     }
   ]
 }

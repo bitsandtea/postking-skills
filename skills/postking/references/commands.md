@@ -685,6 +685,18 @@ pking pending <id> [--json]                Status: pending | executed | failed |
 
 ---
 
+## Agent updates (MCP-only)
+
+There is no `pking` command for agent updates. Website change requests for a site hosted outside PostKing are read and answered with the hosted MCP tools `agent_updates_list`, `agent_update_get` and `agent_update_reply` — see the `postking-agent-updates` skill.
+
+---
+
+## Content handoff (MCP-only)
+
+There is no `pking` command for content handoff. What still has to reach a site PostKing does not serve is listed and recorded with the hosted MCP tools `handoff_list` and `handoff_mark` — see the `postking-content-handoff` skill.
+
+---
+
 ## Error envelope
 
 PostKing returns errors as JSON with consistent shape:
