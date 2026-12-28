@@ -37,7 +37,7 @@ This skill needs 7 core tools:
 **Going deeper (optional)** — read/refresh intelligence on already-registered competitors:
 
 - `competitor_get_comparison` — head-to-head keyword comparison against a competitor.
-- `competitor_recompute_comparison` — refresh that comparison.
+- `competitor_recompute_comparison` — refresh that comparison (20 credits).
 - `competitor_get_overview` — AI-synthesized landscape summary.
 - `competitor_generate_overview` — (re)generate that overview (async).
 - `competitor_comparison_sources` — the SEO sources feeding a comparison.
