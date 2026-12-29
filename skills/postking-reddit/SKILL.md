@@ -63,7 +63,7 @@ Async tools return `{ operationId, status }` — poll `get_job({ operationId })`
 4. **(Optional) Pick a voice.** `list_voices({})` → get a `voiceId`, or use `"none"` for no voice. See the `postking-brand-voice` skill for details on managing voice profiles.
 5. **Rewrite natively.** `reddit_rewrite({ subreddit, voiceId, sourcePostId, angle, length, variations })` (or `sourceContent` + optional `sourceTitle` instead of `sourcePostId`) — `subreddit` and `angle` should come from `reddit_suggest`'s results; `voiceId` is required. Pass `founderContext` only with real facts the user supplied; without it the draft is an observation, how-to or question, never a first-person story. Usually returns the finished post inline; if it returns a `postId` instead, poll `get_post({ postId })` until `operationStatus` is `COMPLETED`.
    Every draft is checked against the subreddit's stated rules and promotion policy, and ends in one of three states:
-   - **passed** — saved approved. Ready for the user to review and post.
+   - **passed** — saved approved. Ready for the user to review and post. It is already the best of several versions: show it as it is, and use `reddit_edit_draft` only when the user asks for a change.
    - **needs review** — quality issues survived automatic repair (the `issues` list says which). NOT approved. Do not post it as it is; edit it or rewrite again.
    - **blocked** — the text breaks a rule the subreddit states, or its promotion policy. `rule_breaks` gives the rule and the quoted words. NOT approved. Do not post it as it is; change the text or pick another subreddit.
    The result shows `counts` (passed / needsReview / blocked) and each draft's `check`. Tell the user which drafts are not ready and why.
